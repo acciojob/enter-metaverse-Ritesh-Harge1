@@ -16,8 +16,8 @@
 
   <script>
     document.getElementById("enterBtn").addEventListener("click", function () {
-      // Change <p> content into <h1>
-      document.getElementById("status").outerHTML = "<h1 id='status'>Entered Metaverse</h1>";
+      // Just change the inner HTML, keep <p> tag
+      document.getElementById("status").innerHTML = "<h1>Entered Metaverse</h1>";
     });
   </script>
 </body>
